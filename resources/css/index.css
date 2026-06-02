@@ -1,0 +1,63 @@
+.container-fluid {
+    background-color: #009AEA;
+    height: 80px;
+}
+
+.navbar-nav{
+    width: 100px;
+    height: 100px;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+body {
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+.hero-img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.side-thumb {
+    width: 90px;
+    height: 90px;
+    border-radius: 10px;
+}
+
+.game-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.rating-box {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #fff;
+    font-size: 14px;
+}
+
+.rating-box{
+    background: #c0392b; 
+}
+.yellow {
+    background: #f1c40f; color: #000;
+}
+.green {background: #27ae60;
+}
+
+.article-box {
+    width: 100%;
+    height: 130px;
+    border-radius: 10px;
+    background: #ddd;
+}
+
+.footer {
+    margin-top: 70px;
+    padding: 40px 0;
+    color: #555;
+}
